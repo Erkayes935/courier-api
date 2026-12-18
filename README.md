@@ -21,7 +21,7 @@ RESTful API untuk pengelolaan master data kurir (**Courier**) yang dibangun meng
 
 1. **Clone repository**
    ```bash
-   git clone [https://github.com](https://github.com/Erkayes935/courier-api)
+   git clone https://github.com/Erkayes935/courier-api
    cd courier-api
    ```
 
