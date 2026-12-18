@@ -46,7 +46,7 @@ RESTful API untuk pengelolaan master data kurir (**Courier**) yang dibangun meng
    ```bash
    php artisan serve
    ```
-   Base URL API: `http://127.0.0`
+   Base URL API: `http://127.0.0.1:8000/api/couriers`
 ## Dokumentasi Endpoint API
 
 Semua endpoint menggunakan header `Accept: application/json`.
